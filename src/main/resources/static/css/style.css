@@ -1,0 +1,210 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ece6de;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:1100px;
+    margin:auto;
+    margin-top:50px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.header h1{
+    font-size:55px;
+    font-weight:900;
+}
+
+.stats{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.top-btn{
+    background:#9b5cf6;
+    color:white;
+    border:3px solid black;
+    padding:15px 25px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.score-box{
+    width:90px;
+    height:90px;
+    border:3px solid black;
+    background:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.title{
+    font-size:12px;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.number{
+    font-size:38px;
+    font-weight:bold;
+}
+
+hr{
+    margin-top:20px;
+    border:1px solid black;
+}
+.game-section{
+
+    margin-top:60px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+}
+
+/* LEFT CARD */
+
+.champion-card{
+    width:620px;
+    height:330px;
+    background:#C8FF0A;
+    border:3px solid black;
+    border-radius:18px;
+    box-shadow:8px 8px black;
+
+    padding:50px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.small-title{
+    font-size:14px;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+#champion{
+    font-size:90px;
+    font-weight:900;
+    line-height:1;
+}
+
+/* RIGHT CARD */
+
+.challenge-card{
+
+    width:430px;
+
+    height:310px;
+
+    background:#ff3b88;
+
+    border:3px solid black;
+
+    border-radius:18px;
+
+    box-shadow:8px 8px black;
+
+    padding:35px;
+
+}
+
+.question{
+
+    color:white;
+
+    font-size:14px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+    margin-bottom:30px;
+
+}
+
+#wordInput{
+    width:100%;
+    height:85px;
+
+    border:3px solid black;
+
+    font-size:24px;
+
+    padding-left:25px;
+
+    outline:none;
+}
+
+#challengeBtn{
+    width:100%;
+    height:85px;
+
+    margin-top:18px;
+
+    border:none;
+
+    background:#8E1F53;
+
+    color:white;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.25s;
+}
+
+#challengeBtn:hover{
+    transform:scale(1.02);
+}
+#wordInput::placeholder{
+    color:#9ca3af;
+    font-weight:bold;
+}
+/* Champion Animation */
+
+.champion-card.animate{
+
+    animation: championPop 0.5s ease;
+
+}
+
+@keyframes championPop{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.08);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}

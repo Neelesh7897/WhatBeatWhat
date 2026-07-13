@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Beats What</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <h1>WHAT BEATS WHAT</h1>
+
+        <div class="stats">
+
+            <button class="top-btn">
+                TOP 10
+            </button>
+
+            <div class="score-box">
+                <span class="title">STREAK</span>
+                <span class="number" id="streak">0</span>
+            </div>
+
+            <div class="score-box">
+                <span class="title">BEST</span>
+                <span class="number" id="best">0</span>
+            </div>
+
+        </div>
+
+    </header>
+
+    <hr>
+
+    <!-- GAME SECTION START -->
+
+    <div class="game-section">
+
+        <div class="champion-card">
+
+            <p class="small-title">
+                CURRENT CHAMPION
+            </p>
+
+            <h2 id="champion">
+                ROCK
+            </h2>
+
+            <p id="reason" class="reason">
+                Start the game by challenging ROCK!
+            </p>
+
+        </div>
+
+        <div class="challenge-card">
+
+            <p class="question" id="question">
+                WHAT BEATS ROCK?
+            </p>
+
+            <input
+                    type="text"
+                    id="wordInput"
+                    placeholder="Type anything..."
+            >
+
+            <button id="challengeBtn">
+                Challenge!
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- GAME SECTION END -->
+
+</div>
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>
